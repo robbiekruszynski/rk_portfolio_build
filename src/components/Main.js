@@ -163,7 +163,15 @@ class Main extends React.Component {
 
               <ProjectCard
                 title="Valspin"
-                tags={['Python 3.10', 'Flask', 'React', 'Material UI (MUI)', 'NIVO charts', 'HTML/CSS']}
+                tags={[
+                  'ETHWarsaw hackathon winner',
+                  'Python 3.10',
+                  'Flask',
+                  'React',
+                  'Material UI (MUI)',
+                  'NIVO charts',
+                  'HTML/CSS',
+                ]}
                 href="https://github.com/robbiekruszynski/warsaw_hack"
                 cta="Github Link"
                 media={<ValspinCarousel />}
@@ -181,7 +189,16 @@ class Main extends React.Component {
 
               <ProjectCard
                 title="SaferBridge"
-                tags={['React', 'Redux', 'React Router', 'Ethers', 'Material UI', 'Solidity', 'Wagmi / Viem']}
+                tags={[
+                  'Istanbul EthGlobal hackathon winner',
+                  'React',
+                  'Redux',
+                  'React Router',
+                  'Ethers',
+                  'Material UI',
+                  'Solidity',
+                  'Wagmi / Viem',
+                ]}
                 href="https://github.com/robbiekruszynski/ist_bridge_2023"
                 cta="Github Link"
                 media={
@@ -191,7 +208,7 @@ class Main extends React.Component {
                 }
               >
                 <p>
-                  <b>Project:</b> EthGlobal Istanbul 2023 build: SaferBridge explores a trust-minimized L2→L2 flow that moves value through L1 using each chain’s native bridge messaging, batching users to amortize gas (normal vs. fast modes) instead of relying on typical third-party relayer/LP bridge assumptions.
+                  <b>Project:</b> Winning hackathon project at EthGlobal Istanbul: SaferBridge explores a trust-minimized L2→L2 flow that moves value through L1 using each chain’s native bridge messaging, batching users to amortize gas (normal vs. fast modes) instead of relying on typical third-party relayer/LP bridge assumptions.
                 </p>
                 <p>
                   <b>Tech:</b> React, Redux, React Router, Ethers, Material UI, Solidity, Wagmi / Viem
@@ -253,6 +270,38 @@ class Main extends React.Component {
                 </p>
                 <p>
                   <b>Note:</b> Built with MediaPipe Hands running in-browser via WASM. Supports pinch-to-grab, pinch-to-pan, and two-handed pinch-spread zoom. A debug panel (D key) exposes live hand landmark data for calibration. Node positions reset on refresh. Persistence not yet implemented, which is either a bug or a feature depending on your philosophy.
+                </p>
+              </ProjectCard>
+
+              <ProjectCard
+                title="ZenMode"
+                tags={[
+                  'Next.js 16',
+                  'React 19',
+                  'TypeScript',
+                  'Tailwind CSS 4',
+                  'ZenRows API',
+                  'Anthropic API',
+                ]}
+                href="https://github.com/robbiekruszynski/ZenMode"
+                cta="Github Link"
+                media={
+                  <div className="work-project-video">
+                    <video controls playsInline preload="metadata" title="ZenMode demo clip">
+                      <source src="/videos/zenmode.mp4" type="video/mp4" />
+                      Your browser does not support the video tag.
+                    </video>
+                  </div>
+                }
+              >
+                <p>
+                  <b>Project:</b> A demo that shows why a scraping API matters: paste a URL, fetch the page, and get a short Claude summary. Toggle ZenRows off for a plain HTTP request (often blocked with 403); turn it on for JS rendering, proxies, and anti-bot handling, then compare raw markdown and the model summary side by side.
+                </p>
+                <p>
+                  <b>Tech:</b> Next.js 16 (App Router), React 19, TypeScript, Tailwind CSS 4, ZenRows Universal Scraper API, Anthropic Messages API
+                </p>
+                <p>
+                  <b>Note:</b> Status banner shows blocked vs. got through vs. retry cases. No database; both APIs called via `fetch` from a single route handler. API keys stay server-side only.
                 </p>
               </ProjectCard>
 

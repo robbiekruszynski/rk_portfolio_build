@@ -76,9 +76,7 @@ class Main extends React.Component {
                 <h4>Focus</h4>
                 <p>Developer Relations Lead | Ecosystem Growth</p>
                 <h4>Tech Stack</h4>
-                <p>React, Next.js, Figma</p>
-                <h4>Web3</h4>
-                <p>Solidity</p>
+                <p>TypeScript, JavaScript, React, Next.js, React Native (Expo), Node.js, Supabase, Solidity</p>
                 <h4>AI Stack</h4>
                 <p>Cursor | Claude | Hermes | OpenClaw</p>
                 <h4>Statement</h4>

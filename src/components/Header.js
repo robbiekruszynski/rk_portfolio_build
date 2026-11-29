@@ -50,7 +50,7 @@ const Header = props => {
             <h1>Robbie Kruszynski</h1>
             <p className="hero-title">Developer Relations Lead</p>
             <p className="hero-subheading">
-              7 years building DevRel across Ethereum: clear documentation, communities worth joining, and onboarding that turns first contact into long-term trust.
+              7 years building DevRel that grows communities and keeps developers building. Clear docs, code examples and boilerplates, hackathons and onboarding that turns first contact into long-term retention. From Web3 infrastructure to AI developer tooling.
             </p>
           </div>
         </div>
